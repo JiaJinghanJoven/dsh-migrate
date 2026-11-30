@@ -85,6 +85,7 @@ export function apply(ctx) {
           try {
             const plan = await importArchive({
               tarPath: body.tarPath.trim(),
+              restoreWorkspaces: Boolean(body.restoreWorkspaces),
               dryRun: Boolean(body.dryRun),
             })
             return json({ ok: true, plan })
