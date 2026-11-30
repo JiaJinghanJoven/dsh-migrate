@@ -1,0 +1,5 @@
+# dsh-migrate bundle patch: one Host row (routes + migration engine) and its
+# client half (Settings → 迁移助手).
+- insert:
+    - id: dsh-migrate
+      name: dsh-migrate
