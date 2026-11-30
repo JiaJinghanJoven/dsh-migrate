@@ -1,6 +1,6 @@
 {
   "name": "dsh-migrate",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "private": true,
   "description": "One-shot full migration for DeepSeek Harness: sessions, attachments, profiles and workspaces in one archive.",
   "type": "module",
